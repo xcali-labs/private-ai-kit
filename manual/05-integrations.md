@@ -4,7 +4,7 @@
 
 https://github.com/xcali-labs/macos-mail-mcp (public, MIT)
 
-Lets an AI search and read Apple Mail and save drafts. No send command. A new draft can only go to someone you have written to before. Gmail works through Apple Mail. Two entries in Jan: `--read-only` and `--write-only`, so drafting can be its own switch. Setup: [prompts/03-apple-mail-mcp.md](../prompts/03-apple-mail-mcp.md).
+Lets an AI search and read Apple Mail and save drafts. No send command. A draft can go to any address. An address you have never written to is named in a warning, so you check it before you send. Gmail works through Apple Mail. Two entries in Jan: `--read-only` and `--write-only`, so drafting can be its own switch. Setup: [prompts/03-apple-mail-mcp.md](../prompts/03-apple-mail-mcp.md).
 
 ## Spark
 
