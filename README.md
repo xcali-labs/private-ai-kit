@@ -51,3 +51,7 @@ Do step 1 and 2 at home, on good Wi-Fi. Then test on a plane, or with Wi-Fi off.
 - **Off stays off.** Cloud models stay off. A tool you switched off stays off until you switch it on.
 
 Tested in December 2026 with Ollama 0.40, Jan 0.8.8 and Qwen 4.
+
+## Licence
+
+© 2026 Xcali. This kit is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and share it, also commercially, as long as you credit Xcali (xcali.ai) and link to the licence. Full text in [LICENSE](LICENSE).
